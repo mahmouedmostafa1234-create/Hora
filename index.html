@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark" data-bs-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-en="Aura — Perfumes &amp; Body Care">Aura — عطور وعناية بالجسم</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&family=Tajawal:wght@400;500;700;800&display=swap"
+    rel="stylesheet">
+
+  <link id="bootstrapCss" rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="Css/style.css">
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      try {
+        if (localStorage.getItem("Aura-theme") === "light") {
+          root.setAttribute("data-theme", "light");
+          root.setAttribute("data-bs-theme", "light");
+        }
+        if (localStorage.getItem("Aura-lang") === "en") {
+          root.lang = "en";
+          root.dir = "ltr";
+          var bs = document.getElementById("bootstrapCss");
+          bs.href = bs.href.replace("bootstrap.rtl.min.css", "bootstrap.min.css");
+        }
+      } catch (e) { }
+    })();
+  </script>
+</head>
+
+<body>
+  <div class="lang-loader" id="langLoader" aria-hidden="true">
+    <span class="lang-loader-logo">Aura</span>
+    <span class="lang-loader-bar"></span>
+  </div>
+
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg container-fluid px-3 px-lg-4 px-xxl-5" aria-label="القائمة الرئيسية"
+      data-en-aria-label="Main navigation">
+      <a class="brand navbar-brand" href="#home" aria-label="Aura">Aura</a>
+
+      <div class="header-actions order-lg-3">
+        <button type="button" class="icon-btn" id="langToggle" aria-label="Switch to English">EN</button>
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="تفعيل الوضع الفاتح">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" />
+          </svg>
+        </button>
+        <a class="btn btn-gold header-cta" href="#contact" data-en="Order Now">اطلبي دلوقتي</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+          aria-controls="mainNav" aria-expanded="false" aria-label="فتح القائمة" data-en-aria-label="Open menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse order-lg-2" id="mainNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="#home" data-en="Home">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="#best-sellers" data-en="Best Sellers">الأكثر طلبًا</a></li>
+          <li class="nav-item"><a class="nav-link" href="#collections" data-en="Collections">الأقسام</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gifts" data-en="Gift Sets">البوكسات</a></li>
+          <li class="nav-item"><a class="nav-link" href="#story" data-en="Our Story">حكايتنا</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact" data-en="Contact">تواصل</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow" dir="ltr">SCENT BEYOND WORDS</p>
+          <h1 data-en="Every scent has a story">كل ريحة ليها حكاية</h1>
+          <p class="hero-description"
+            data-en="Perfumes for women and men, body mists and body care. Choose the scent that speaks for you.">
+            عطور حريمي ورجالي وبادي ميست وعناية بالجسم. اختاري الريحة اللي تحكي عنك.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold btn-lg" href="#best-sellers" data-en="Explore Perfumes">استكشفي العطور</a>
+            <a class="btn btn-ghost btn-lg" href="#collections" data-en="Shop Now">تسوقي دلوقتي</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="best-sellers" class="section">
+      <div class="container">
+        <span class="small-title" data-en="Best Sellers">الأعلى مبيعًا</span>
+        <h2 class="section-title" data-en="Most Requested Perfumes">العطور الأكثر طلبًا</h2>
+
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6">
+            <article class="card product-card h-100">
+              <img src="images/perfume-oriental-03-royal-amber.webp" class="card-img-top" loading="lazy"
+                alt="زجاجة عطر رويال أمبر باللون العنابي" data-en-alt="Burgundy bottle of Royal Amber perfume">
+              <div class="card-body">
+                <h3 class="card-title" data-en="Royal Amber">رويال أمبر</h3>
+                <p class="card-text" data-en="Amber, rose, frankincense">عنبر، ورد، لبان</p>
+                <p class="price" data-en="EGP 2050">2050 ج.م</p>
+                <a href="https://wa.me/201156263036" target="_blank" rel="noopener" class="btn btn-gold"
+                  data-msg="عايزة أطلب عطر رويال أمبر" data-msg-en="I'd like to order the Royal Amber perfume"
+                  data-en="Order Now">اطلبي الآن</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <article class="card product-card h-100">
+              <img src="images/perfume-oriental-01-desert-amber.webp" class="card-img-top" loading="lazy"
+                alt="زجاجة عطر ديزرت أمبر باللون الكهرماني" data-en-alt="Amber bottle of Desert Amber perfume">
+              <div class="card-body">
+                <h3 class="card-title" data-en="Desert Amber">ديزرت أمبر</h3>
+                <p class="card-text" data-en="Amber, cinnamon, oud">عنبر، قرفة، عود</p>
+                <p class="price" data-en="EGP 1850">1850 ج.م</p>
+                <a href="https://wa.me/201156263036" target="_blank" rel="noopener" class="btn btn-gold"
+                  data-msg="عايزة أطلب عطر ديزرت أمبر" data-msg-en="I'd like to order the Desert Amber perfume"
+                  data-en="Order Now">اطلبي الآن</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <article class="card product-card h-100">
+              <img src="images/perfume-men-01-noir-intense.webp" class="card-img-top" loading="lazy"
+                alt="زجاجة عطر نوار إنتنس الأسود" data-en-alt="Black bottle of Noir Intense perfume">
+              <div class="card-body">
+                <h3 class="card-title" data-en="Noir Intense">نوار إنتنس</h3>
+                <p class="card-text" data-en="Oud, spices, dark woods">عود، توابل، خشب داكن</p>
+                <p class="price" data-en="EGP 1650">1650 ج.م</p>
+                <a href="https://wa.me/201156263036" target="_blank" rel="noopener" class="btn btn-gold"
+                  data-msg="عايز أطلب عطر نوار إنتنس" data-msg-en="I'd like to order the Noir Intense perfume"
+                  data-en="Order Now">اطلبي الآن</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <article class="card product-card h-100">
+              <img src="images/perfume-women-01-rose-blossom.webp" class="card-img-top" loading="lazy"
+                alt="زجاجة عطر روز بلوسوم الوردي" data-en-alt="Pink bottle of Rose Blossom perfume">
+              <div class="card-body">
+                <h3 class="card-title" data-en="Rose Blossom">روز بلوسوم</h3>
+                <p class="card-text" data-en="Rose, jasmine, musk">ورد، ياسمين، مسك</p>
+                <p class="price" data-en="EGP 1450">1450 ج.م</p>
+                <a href="https://wa.me/201156263036" target="_blank" rel="noopener" class="btn btn-gold"
+                  data-msg="عايزة أطلب عطر روز بلوسوم" data-msg-en="I'd like to order the Rose Blossom perfume"
+                  data-en="Order Now">اطلبي الآن</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="collections" class="section">
+      <div class="container">
+        <span class="small-title" data-en="Our Collection">مجموعتنا</span>
+        <h2 class="section-title" data-en="Choose the scent that suits you">اختاري الريحة اللي شبهك</h2>
+
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6">
+            <article class="card collection-card h-100">
+              <img src="images/perfume-women-03-velvet-oud.webp" class="card-img-top" loading="lazy" alt="عطور حريمي"
+                data-en-alt="Women's perfumes">
+              <div class="card-body">
+                <h3 class="card-title" data-en="Women's Perfumes">عطور حريمي</h3>
+                <p class="card-text" data-en="Rose, vanilla and musk">ورد وفانليا ومسك</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <article class="card collection-card h-100">
+              <img src="images/perfume-men-01-noir-intense.webp" class="card-img-top" loading="lazy" alt="عطور رجالي"
+                data-en-alt="Men's perfumes">
+              <div class="card-body">
+                <h3 class="card-title" data-en="Men's Perfumes">عطور رجالي</h3>
+                <p class="card-text" data-en="Woods, oud and spices">خشب وعود وتوابل</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <article class="card collection-card h-100">
+              <img src="images/perfume-oriental-04-arabian-oud.webp" class="card-img-top" loading="lazy"
+                alt="العطور الشرقية" data-en-alt="Oriental perfumes">
+              <div class="card-body">
+                <h3 class="card-title" data-en="Oriental Perfumes">العطور الشرقية</h3>
+                <p class="card-text" data-en="Oud, amber and warm scents">عود وعنبر وروائح دافئة</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <article class="card collection-card h-100">
+              <img src="images/images (4).jpeg" class="card-img-top" loading="lazy" alt="العناية بالجسم"
+                data-en-alt="Body care">
+              <div class="card-body">
+                <h3 class="card-title" data-en="Body Care">العناية بالجسم</h3>
+                <p class="card-text" data-en="Lotions, oils and scrubs">لوشن وزيوت وسكرب</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why-us" class="section">
+      <div class="container">
+        <span class="small-title" data-en="Why Choose Us">ليه تختارينا</span>
+        <h2 class="section-title" data-en="Why Aura?">ليه Aura؟</h2>
+
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6">
+            <div class="card why-card h-100">
+              <div class="card-body">
+                <h3 class="card-title" data-en="Cash on Delivery">الدفع عند الاستلام</h3>
+                <p class="card-text" data-en="Pay after you receive and check your order">ادفعي بعد ما تستلمي وتعاينّي
+                  طلبك</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="card why-card h-100">
+              <div class="card-body">
+                <h3 class="card-title" data-en="Nationwide Shipping">شحن لكل المحافظات</h3>
+                <p class="card-text" data-en="Door-to-door delivery all over Egypt">توصيل لحد باب البيت في مصر كلها</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="card why-card h-100">
+              <div class="card-body">
+                <h3 class="card-title" data-en="Elegant Gift Wrapping">تغليف هدايا أنيق</h3>
+                <p class="card-text" data-en="Ready-made boxes to delight the people you love">بوكسات جاهزة تفرّح اللي
+                  بتحبيهم</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="card why-card h-100">
+              <div class="card-body">
+                <h3 class="card-title" data-en="Exchange &amp; Returns">استبدال واسترجاع</h3>
+                <p class="card-text" data-en="Within 14 days of delivery">14 يوم من الاستلام</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gifts" class="section">
+      <div class="container">
+        <span class="small-title" data-en="Gift Sets">بوكسات الهدايا</span>
+        <h2 class="section-title" data-en="A gift that speaks without words">هدية بتتقال من غير كلام</h2>
+
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6">
+            <article class="card product-card h-100">
+              <img src="images/gift-ivory-perfume-duo.webp" class="card-img-top" loading="lazy"
+                alt="صندوق هدايا كريمي بشريطة ذهبية فيه عطر كبير وعطر ميني وردي"
+                data-en-alt="Cream gift box with a gold ribbon, a full-size perfume and a pink mini perfume">
+              <div class="card-body">
+                <h3 class="card-title" data-en="Ivory Perfume Box">بوكس العطر الأيفوري</h3>
+                <p class="card-text" data-en="A perfume and a mini in an elegant cream box">عطر وميني في بوكس كريمي أنيق
+                </p>
+                <p class="price" data-en="EGP 1990">1990 ج.م</p>
+                <a href="https://wa.me/201156263036" target="_blank" rel="noopener" class="btn btn-gold"
+                  data-msg="عايزة أطلب بوكس العطر الأيفوري" data-msg-en="I'd like to order the Ivory Perfume Box"
+                  data-en="Order the Box">اطلبي البوكس</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <article class="card product-card h-100">
+              <img src="images/gift-pink-perfume-mist.webp" class="card-img-top" loading="lazy"
+                alt="بوكس وردي فيه زجاجة عطر وبادي ميست وردة طبيعية بجانبه"
+                data-en-alt="Pink box with a perfume and body mist next to a fresh rose">
+              <div class="card-body">
+                <h3 class="card-title" data-en="Rose Box">بوكس الورد</h3>
+                <p class="card-text" data-en="A perfume and body mist in a delicate pink box">عطر وبادي ميست في بوكس
+                  وردي رقيق</p>
+                <p class="price" data-en="EGP 1790">1790 ج.م</p>
+                <a href="https://wa.me/201156263036" target="_blank" rel="noopener" class="btn btn-gold"
+                  data-msg="عايزة أطلب بوكس الورد" data-msg-en="I'd like to order the Rose Box"
+                  data-en="Order the Box">اطلبي البوكس</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <article class="card product-card h-100">
+              <img src="images/gift-noir-perfume-mist.webp" class="card-img-top" loading="lazy"
+                alt="بوكس أسود بشريطة ذهبية فيه عطر وميست باللون الأسود"
+                data-en-alt="Black box with a gold ribbon, a black perfume and mist">
+              <div class="card-body">
+                <h3 class="card-title" data-en="Noir Box">بوكس نوار</h3>
+                <p class="card-text" data-en="A perfume and mist in an elegant black box">عطر وميست في بوكس أسود أنيق
+                </p>
+                <p class="price" data-en="EGP 1890">1890 ج.م</p>
+                <a href="https://wa.me/201156263036" target="_blank" rel="noopener" class="btn btn-gold"
+                  data-msg="عايزة أطلب بوكس نوار" data-msg-en="I'd like to order the Noir Box"
+                  data-en="Order the Box">اطلبي البوكس</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <article class="card product-card h-100">
+              <img src="images/gift-burgundy-oud.webp" class="card-img-top" loading="lazy"
+                alt="بوكس بورجندي بزخارف ذهبية فيه زجاجة عود وكريم على قطيفة"
+                data-en-alt="Burgundy box with gold details holding an oud bottle and cream on velvet">
+              <div class="card-body">
+                <h3 class="card-title" data-en="Burgundy Oud Box">بوكس العود البورجندي</h3>
+                <p class="card-text" data-en="Oud and cream in a luxurious burgundy box">عود وكريم في بوكس بورجندي فاخر
+                </p>
+                <p class="price" data-en="EGP 2390">2390 ج.م</p>
+                <a href="https://wa.me/201156263036" target="_blank" rel="noopener" class="btn btn-gold"
+                  data-msg="عايزة أطلب بوكس العود البورجندي" data-msg-en="I'd like to order the Burgundy Oud Box"
+                  data-en="Order the Box">اطلبي البوكس</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <article class="card product-card h-100">
+              <img src="images/gift-ivory-body-care.webp" class="card-img-top" loading="lazy"
+                alt="بوكس كريمي فيه لوشن وبتر وشاور جل وزيت للجسم"
+                data-en-alt="Cream box with body lotion, body butter, shower gel and body oil">
+              <div class="card-body">
+                <h3 class="card-title" data-en="Ivory Body Care Box">بوكس العناية الأيفوري</h3>
+                <p class="card-text" data-en="A complete 4-product care set">مجموعة عناية كاملة من 4 منتجات</p>
+                <p class="price" data-en="EGP 1190">1190 ج.م</p>
+                <a href="https://wa.me/201156263036" target="_blank" rel="noopener" class="btn btn-gold"
+                  data-msg="عايزة أطلب بوكس العناية الأيفوري" data-msg-en="I'd like to order the Ivory Body Care Box"
+                  data-en="Order the Box">اطلبي البوكس</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <article class="card product-card h-100">
+              <img src="images/gift-pink-body-care.webp" class="card-img-top" loading="lazy"
+                alt="بوكس وردي فيه لوشن وسكراب وزيت للجسم بجانب وردة"
+                data-en-alt="Pink box with body lotion, scrub and oil next to a rose">
+              <div class="card-body">
+                <h3 class="card-title" data-en="Rose Body Care Box">بوكس العناية الوردي</h3>
+                <p class="card-text" data-en="Lotion, scrub and oil in a pink box">لوشن وسكراب وزيت في بوكس وردي</p>
+                <p class="price" data-en="EGP 1150">1150 ج.م</p>
+                <a href="https://wa.me/201156263036" target="_blank" rel="noopener" class="btn btn-gold"
+                  data-msg="عايزة أطلب بوكس العناية الوردي" data-msg-en="I'd like to order the Rose Body Care Box"
+                  data-en="Order the Box">اطلبي البوكس</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <article class="card product-card h-100">
+              <img src="images/gift-his-and-hers.webp" class="card-img-top" loading="lazy"
+                alt="بوكس ذهبي فيه عطر وردي حريمي وعطر أسود رجالي"
+                data-en-alt="Gold box with a pink women's perfume and a black men's perfume">
+              <div class="card-body">
+                <h3 class="card-title" data-en="His &amp; Hers Box">بوكس هو وهي</h3>
+                <p class="card-text" data-en="Two perfumes: one for him, one for her">عطرين: واحد ليه وواحد ليها</p>
+                <p class="price" data-en="EGP 2790">2790 ج.م</p>
+                <a href="https://wa.me/201156263036" target="_blank" rel="noopener" class="btn btn-gold"
+                  data-msg="عايزة أطلب بوكس هو وهي" data-msg-en="I'd like to order the His &amp; Hers Box"
+                  data-en="Order the Box">اطلبي البوكس</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <article class="card product-card h-100">
+              <img src="images/gift-signature-perfume.webp" class="card-img-top" loading="lazy"
+                alt="بوكس كريمي فيه عطر وميست ولوشن وبتر للجسم"
+                data-en-alt="Cream box with a perfume, mist, body lotion and body butter">
+              <div class="card-body">
+                <h3 class="card-title" data-en="Signature Box">بوكس السجنتشر</h3>
+                <p class="card-text" data-en="Perfume, mist, lotion and butter in one box">عطر وميست ولوشن وبتر في بوكس
+                  واحد</p>
+                <p class="price" data-en="EGP 2290">2290 ج.م</p>
+                <a href="https://wa.me/201156263036" target="_blank" rel="noopener" class="btn btn-gold"
+                  data-msg="عايزة أطلب بوكس السجنتشر" data-msg-en="I'd like to order the Signature Box"
+                  data-en="Order the Box">اطلبي البوكس</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" class="story py-5">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6 text-center text-lg-start">
+            <span class="small-title" data-en="Our Story">حكايتنا</span>
+            <h2 class="section-title" data-en="The story behind every scent">الحكاية ورا كل ريحة</h2>
+            <p class="story-text"
+              data-en="We believe your scent is part of who you are. We choose balanced blends and simple, elegant packaging, so every day has a moment that's yours.">
+              بنؤمن إن الريحة جزء من شخصيتك. بنختار تركيبات متوازنة وتغليف بسيط وأنيق، عشان كل يوم يبقى فيه لحظة تخصك.
+            </p>
+          </div>
+
+          <div class="col-lg-6">
+            <img src="images/story-art-of-fragrance.webp" class="img-fluid rounded" loading="lazy"
+              alt="زجاجة عطر Aura في ضوء الشمس" data-en-alt="Aura perfume bottle in sunlight">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-band" id="contact">
+      <div class="container text-center">
+        <h2 data-en="Not sure which perfume to choose?">مش عارفة تختاري العطر المناسب؟</h2>
+        <p class="contact-subtitle" data-en="We'll help you find the scent that suits you">هنساعدك تلاقي الريحة اللي
+          شبهك</p>
+        <a class="btn contact-btn" id="whatsappLink" href="https://wa.me/201156263036" target="_blank" rel="noopener"
+          data-en="Message us on WhatsApp">كلمينا على واتساب</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="site-footer pt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-12">
+          <a href="#home" class="logo">Aura</a>
+          <p class="mt-3 mb-0"><bdi dir="ltr">Scent Beyond Words</bdi></p>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <h2 class="footer-title" data-en="Quick Links">روابط سريعة</h2>
+          <ul class="list-unstyled p-0">
+            <li class="mb-2"><a href="#best-sellers" data-en="Best Sellers">الأكثر طلبًا</a></li>
+            <li class="mb-2"><a href="#collections" data-en="Collections">الأقسام</a></li>
+            <li class="mb-2"><a href="#gifts" data-en="Gift Sets">البوكسات</a></li>
+            <li class="mb-2"><a href="#story" data-en="Our Story">حكايتنا</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <h2 class="footer-title" data-en="Contact Us">تواصل معانا</h2>
+          <ul class="list-unstyled p-0">
+            <li class="mb-2"><a href="https://wa.me/201156263036" target="_blank" rel="noopener"><span
+                  data-en="WhatsApp:">واتساب:</span> <bdi dir="ltr">01156263036</bdi></a></li>
+            <li class="mb-2"><a href="mailto:example@gmail.com">example@gmail.com</a></li>
+            <li class="mb-2" data-en="Daily from 10 AM to 10 PM">يوميًا من 10 ص لـ 10 م</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center mt-4 py-3">
+        <p class="mb-0" data-en="© Aura 2026. All rights reserved.">© Aura 2026. كل الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="Js/script.js"></script>
+</body>
+
+</html>
