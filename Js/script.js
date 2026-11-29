@@ -76,7 +76,7 @@
   themeBtn.addEventListener("click", () => {
     const next = root.dataset.theme === "light" ? "dark" : "light";
     applyTheme(next);
-    save("Aura-theme", next);
+    save("Hora-theme", next);
   });
 
   langBtn.addEventListener("click", async () => {
@@ -92,7 +92,7 @@
       setTimeout(resolve, 3000);
     });
     applyLanguage(next);
-    save("Aura-lang", next);
+    save("Hora-lang", next);
     await Promise.all([cssReady, wait(WAIT_TIME)]);
 
     loader.classList.remove("show");
